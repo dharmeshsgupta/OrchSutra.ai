@@ -1,6 +1,6 @@
 # OrchSutra.ai
 
-Multi-provider AI routing and agent builder platform that a powered by FastAPI + React.
+Multi-provider AI routing and agent builder platform that  powered by FastAPI + React.
 
 The stack includes:
 - API routing backend for provider abstraction and failover
